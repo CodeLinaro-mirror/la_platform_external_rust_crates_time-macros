@@ -1,0 +1,19 @@
+name: "time-macros"
+description: "Procedural macros for the time crate."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/time-macros"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/time-macros/time-macros-0.1.1.crate"
+  }
+  version: "0.1.1"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2020
+    month: 10
+    day: 21
+  }
+}
